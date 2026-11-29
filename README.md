@@ -38,7 +38,7 @@ Total: **216,006** lines of code across **486** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,028 · **Forks**: 84 · **Open issues**: 133 · **Contributors**: 25
+- **Stars**: 1,034 · **Forks**: 84 · **Open issues**: 133 · **Contributors**: 25
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **216,006** lines of code across **486** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 6 | 62 | 1 | 0 | 1 | 64 |
-| last60d | 2026-09-29 | 10 | 147 | 1 | 0 | 3 | 147 |
-| 90d | 2026-08-30 | 19 | 227 | 1 | 15 | 4 | 358 |
-| last180d | 2026-06-01 | 41 | 568 | 1 | 128 | 5 | 701 |
-| 360d | 2025-12-03 | 48 | 667 | 1 | 128 | 5 | 807 |
-| last720d | 2024-12-08 | 48 | 667 | 1 | 128 | 5 | 824 |
+| 30d | 2026-10-30 | 5 | 62 | 1 | 0 | 1 | 0 |
+| last60d | 2026-09-30 | 10 | 147 | 1 | 0 | 3 | 0 |
+| 90d | 2026-08-31 | 18 | 219 | 1 | 15 | 4 | 0 |
+| last180d | 2026-06-02 | 41 | 565 | 1 | 128 | 5 | 0 |
+| 360d | 2025-12-04 | 48 | 667 | 1 | 128 | 5 | 0 |
+| last720d | 2024-12-09 | 48 | 667 | 1 | 128 | 5 | 824 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for h5i lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:25:51Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:31:12Z._
