@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2098245,
       "digest": "sha256:f66ab70f7c810c0b49468e5be31b6917e31dabdc8bae1234d4d5c2bfef39dcd8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:38bce04e606975a02b47eae34a519950166f27e15016fe7001afa3c59d675a04",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3268898,
       "digest": "sha256:6ea6ddf1e19a59d3f5988a51cf59c32be1ea24a7d2a08d0a9dd708c8d5da1f74",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1909931,
       "digest": "sha256:8a9e2bb9ca21dfdb2968dc2728f9230beb47f7ae3e02c6ac8f2be3849db61fc9",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:df0068d837cc09ecb4bc2e05deb3ab1beaea9cfa3813587624f5b65d6b305314",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 12242913,
       "digest": "sha256:df4389bbb9236b761ce2605c3c6cb3b15f177cda814e8bc7603a008150134a61",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:0223456cb00bb6de543b4b59cb479ca251978fa24191f48e990370eead855a78",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 12415995,
       "digest": "sha256:47451ebb8eca94157182de05052d9f288df3e3b27c0980d7dbf927eba648f992",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-pc-windows-msvc.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 14381546,
       "digest": "sha256:cee3ede12ba4f7b4c63ab5c143e43279de26ddf2c8ad6e90b7592f3a8a5b1235",
-      "download_count": 11,
+      "download_count": 12,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 3112775,
       "digest": "sha256:b300fb506c5a3c772c4bf15ed08ebe32828d075bd2b50525c4b17bc574f1314f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:a8cb1580a8690bdb40033d4dfa29e24b6a6ccaa7f8388cd165ee9673bc8e02f4",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 4324875,
       "digest": "sha256:1546436a740824f6301737b176d32b481e8ed4a30816060906f60d6c5c2968f1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip"
