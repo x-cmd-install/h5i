@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-An Axum-based Rust web framework with Lean 4-verifiable application kernels that run on servers, bare-metal embedded devices, and GPUs, plus integrated security testing.
+A Rust framework for building and formally verifying applications across servers, embedded devices, and GPUs, powered by Lean 4, with integrated security testing and Axum-based web development.
 
 [![x-cmd/install — h5i Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/h5i.svg)](https://x-cmd.com/install/h5i)
 
@@ -14,7 +14,7 @@ x install h5i
 
 ## Code insight
 
-Total: **216,047** lines of code across **486** files in the top 5 languages.
+Total: **216,082** lines of code across **486** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -22,7 +22,7 @@ Total: **216,047** lines of code across **486** files in the top 5 languages.
 | Lean | 47,763 | 8,013 | 5,732 | 152 |
 | Json | 13,596 | 0 | 0 | 29 |
 | Tsx | 6,454 | 238 | 261 | 16 |
-| Css | 6,405 | 292 | 219 | 8 |
+| Css | 6,439 | 292 | 219 | 8 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **216,047** lines of code across **486** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.7` (2026-11-28)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 1,037 · **Forks**: 84 · **Open issues**: 133 · **Contributors**: 25
+- **Stars**: 1,038 · **Forks**: 84 · **Open issues**: 133 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 669 · **Open PRs**: 1 · **Closed issues**: 128 · **Open issues**: 5 · **Commits**: 826
+- **Releases**: 48 · **Merged PRs**: 673 · **Open PRs**: 1 · **Closed issues**: 128 · **Open issues**: 5 · **Commits**: 830
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 61 | 1 | 0 | 1 | 42 |
-| last60d | 2026-10-01 | 10 | 144 | 1 | 0 | 3 | 128 |
-| 90d | 2026-09-01 | 18 | 216 | 1 | 15 | 4 | 198 |
-| last180d | 2026-06-03 | 41 | 566 | 1 | 128 | 5 | 686 |
-| 360d | 2025-12-05 | 48 | 669 | 1 | 128 | 5 | 809 |
-| last720d | 2024-12-10 | 48 | 669 | 1 | 128 | 5 | 826 |
+| 30d | 2026-11-01 | 5 | 65 | 1 | 0 | 1 | 46 |
+| last60d | 2026-10-02 | 9 | 144 | 1 | 0 | 3 | 132 |
+| 90d | 2026-09-02 | 18 | 217 | 1 | 14 | 4 | 202 |
+| last180d | 2026-06-04 | 41 | 570 | 1 | 128 | 5 | 690 |
+| 360d | 2025-12-06 | 48 | 673 | 1 | 128 | 5 | 813 |
+| last720d | 2024-12-11 | 48 | 673 | 1 | 128 | 5 | 830 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for h5i lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T11:00:26Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:06:19Z._

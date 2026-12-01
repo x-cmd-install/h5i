@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-An Axum-based Rust web framework with Lean 4-verifiable application kernels that run on servers, bare-metal embedded devices, and GPUs, plus integrated security testing.
+A Rust framework for building and formally verifying applications across servers, embedded devices, and GPUs, powered by Lean 4, with integrated security testing and Axum-based web development.
 
 [![x-cmd/install — h5i Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/h5i.svg?lang=zh)](https://x-cmd.com/install/h5i)
 
@@ -14,7 +14,7 @@ x install h5i
 
 ## 代码洞察
 
-合计: **216,047** 行代码（覆盖前 5 种语言、共 **486** 个文件）。
+合计: **216,082** 行代码（覆盖前 5 种语言、共 **486** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
@@ -22,7 +22,7 @@ x install h5i
 | Lean | 47,763 | 8,013 | 5,732 | 152 |
 | Json | 13,596 | 0 | 0 | 29 |
 | Tsx | 6,454 | 238 | 261 | 16 |
-| Css | 6,405 | 292 | 219 | 8 |
+| Css | 6,439 | 292 | 219 | 8 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install h5i
 ## 发布
 
 - **最新版本**: `v0.5.7` (2026-11-28)
-- **最近提交**: 2026-11-29
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 32 个
 
 ## 流行度
 
-- **Star**: 1,037 · **Fork**: 84 · **开放 issue**: 133 · **贡献者**: 25
+- **Star**: 1,038 · **Fork**: 84 · **开放 issue**: 133 · **贡献者**: 25
 
 ## 累计统计
 
-- **发布数**: 48 · **已合并 PR**: 669 · **开放 PR**: 1 · **已关闭 issue**: 128 · **开放 issue**: 5 · **提交数**: 826
+- **发布数**: 48 · **已合并 PR**: 673 · **开放 PR**: 1 · **已关闭 issue**: 128 · **开放 issue**: 5 · **提交数**: 830
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 61 | 1 | 0 | 1 | 42 |
-| last60d | 2026-10-01 | 10 | 144 | 1 | 0 | 3 | 128 |
-| 90d | 2026-09-01 | 18 | 216 | 1 | 15 | 4 | 198 |
-| last180d | 2026-06-03 | 41 | 566 | 1 | 128 | 5 | 686 |
-| 360d | 2025-12-05 | 48 | 669 | 1 | 128 | 5 | 809 |
-| last720d | 2024-12-10 | 48 | 669 | 1 | 128 | 5 | 826 |
+| 30d | 2026-11-01 | 5 | 65 | 1 | 0 | 1 | 46 |
+| last60d | 2026-10-02 | 9 | 144 | 1 | 0 | 3 | 132 |
+| 90d | 2026-09-02 | 18 | 217 | 1 | 14 | 4 | 202 |
+| last180d | 2026-06-04 | 41 | 570 | 1 | 128 | 5 | 690 |
+| 360d | 2025-12-06 | 48 | 673 | 1 | 128 | 5 | 813 |
+| last720d | 2024-12-11 | 48 | 673 | 1 | 128 | 5 | 830 |
 
 ## Release 资产
 
@@ -101,4 +101,4 @@ h5i 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T11:00:27Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:06:19Z._
