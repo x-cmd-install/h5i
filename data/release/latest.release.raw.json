@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3268898,
       "digest": "sha256:6ea6ddf1e19a59d3f5988a51cf59c32be1ea24a7d2a08d0a9dd708c8d5da1f74",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2113144,
       "digest": "sha256:07102e214c5eaa2e16a2f333b39e25ee2507245f5f60399825921ef98cd46b75",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 3059507,
       "digest": "sha256:aabb3b360b60bb5dfc20992a91a1f1bfb5cfb8c98e066c6a70c328bd65c8dffc",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-pc-windows-msvc.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 1880209,
       "digest": "sha256:955971909a5078ac0c83f64177c5e096a58cb0111b90d22d67ea211d243e87cb",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 12242913,
       "digest": "sha256:df4389bbb9236b761ce2605c3c6cb3b15f177cda814e8bc7603a008150134a61",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 105,
       "digest": "sha256:0223456cb00bb6de543b4b59cb479ca251978fa24191f48e990370eead855a78",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 12415995,
       "digest": "sha256:47451ebb8eca94157182de05052d9f288df3e3b27c0980d7dbf927eba648f992",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-pc-windows-msvc.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 14381546,
       "digest": "sha256:cee3ede12ba4f7b4c63ab5c143e43279de26ddf2c8ad6e90b7592f3a8a5b1235",
-      "download_count": 12,
+      "download_count": 15,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 4324875,
       "digest": "sha256:1546436a740824f6301737b176d32b481e8ed4a30816060906f60d6c5c2968f1",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 3238253,
       "digest": "sha256:deed4f9a140f56c0ebca4a281a3f51e750a7c086ba57d516b812c551761856c8",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
       "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
