@@ -14,7 +14,7 @@ x install h5i
 
 ## Code insight
 
-Total: **216,082** lines of code across **486** files in the top 5 languages.
+Total: **216,118** lines of code across **486** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,27 +33,27 @@ Total: **216,082** lines of code across **486** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.7` (2026-11-28)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-04
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 1,048 · **Forks**: 84 · **Open issues**: 133 · **Contributors**: 25
+- **Stars**: 1,052 · **Forks**: 84 · **Open issues**: 133 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 673 · **Open PRs**: 1 · **Closed issues**: 128 · **Open issues**: 5 · **Commits**: 830
+- **Releases**: 48 · **Merged PRs**: 675 · **Open PRs**: 1 · **Closed issues**: 128 · **Open issues**: 5 · **Commits**: 832
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 4 | 53 | 1 | 0 | 1 | 46 |
-| last60d | 2026-10-05 | 9 | 137 | 1 | 0 | 3 | 132 |
-| 90d | 2026-09-05 | 17 | 207 | 1 | 10 | 4 | 202 |
-| last180d | 2026-06-07 | 41 | 557 | 1 | 128 | 5 | 690 |
-| 360d | 2025-12-09 | 48 | 673 | 1 | 128 | 5 | 813 |
-| last720d | 2024-12-14 | 48 | 673 | 1 | 128 | 5 | 830 |
+| 30d | 2026-11-05 | 4 | 48 | 1 | 0 | 1 | 48 |
+| last60d | 2026-10-06 | 8 | 134 | 1 | 0 | 3 | 134 |
+| 90d | 2026-09-06 | 17 | 205 | 1 | 10 | 4 | 204 |
+| last180d | 2026-06-08 | 40 | 557 | 1 | 128 | 5 | 692 |
+| 360d | 2025-12-10 | 48 | 675 | 1 | 128 | 5 | 815 |
+| last720d | 2024-12-15 | 48 | 675 | 1 | 128 | 5 | 832 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for h5i lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:33:50Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:32:57Z._
