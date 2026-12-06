@@ -33,27 +33,27 @@ Total: **216,118** lines of code across **486** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.7` (2026-11-28)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 32
 
 ## Popularity
 
-- **Stars**: 1,052 · **Forks**: 84 · **Open issues**: 133 · **Contributors**: 25
+- **Stars**: 1,052 · **Forks**: 85 · **Open issues**: 133 · **Contributors**: 25
 
 ## Totals (cumulative)
 
-- **Releases**: 48 · **Merged PRs**: 675 · **Open PRs**: 1 · **Closed issues**: 128 · **Open issues**: 5 · **Commits**: 832
+- **Releases**: 48 · **Merged PRs**: 677 · **Open PRs**: 1 · **Closed issues**: 128 · **Open issues**: 5 · **Commits**: 834
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 4 | 48 | 1 | 0 | 1 | 48 |
-| last60d | 2026-10-06 | 8 | 134 | 1 | 0 | 3 | 134 |
-| 90d | 2026-09-06 | 17 | 205 | 1 | 10 | 4 | 204 |
-| last180d | 2026-06-08 | 40 | 557 | 1 | 128 | 5 | 692 |
-| 360d | 2025-12-10 | 48 | 675 | 1 | 128 | 5 | 815 |
-| last720d | 2024-12-15 | 48 | 675 | 1 | 128 | 5 | 832 |
+| 30d | 2026-11-06 | 4 | 48 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-07 | 8 | 134 | 1 | 0 | 3 | 0 |
+| 90d | 2026-09-07 | 16 | 204 | 1 | 10 | 4 | 0 |
+| last180d | 2026-06-09 | 40 | 559 | 1 | 128 | 5 | 0 |
+| 360d | 2025-12-11 | 48 | 677 | 1 | 128 | 5 | 0 |
+| last720d | 2024-12-16 | 48 | 677 | 1 | 128 | 5 | 834 |
 
 ## Release assets
 
@@ -101,4 +101,4 @@ Install metadata for h5i lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:32:57Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:44:51Z._
