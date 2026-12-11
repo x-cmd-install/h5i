@@ -1,8 +1,8 @@
 {
-  "url": "https://api.github.com/repos/h5i-dev/h5i/releases/461220252",
-  "assets_url": "https://api.github.com/repos/h5i-dev/h5i/releases/461220252/assets",
-  "upload_url": "https://uploads.github.com/repos/h5i-dev/h5i/releases/461220252/assets{?name,label}",
-  "html_url": "https://github.com/h5i-dev/h5i/releases/tag/v0.5.7",
+  "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/461220252",
+  "assets_url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/461220252/assets",
+  "upload_url": "https://uploads.github.com/repos/nocompiler-dev/h5i/releases/461220252/assets{?name,label}",
+  "html_url": "https://github.com/nocompiler-dev/h5i/releases/tag/v0.5.7",
   "id": 461220252,
   "author": {
     "login": "github-actions[bot]",
@@ -37,7 +37,7 @@
   "published_at": "2026-11-28T01:40:25Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777377",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777377",
       "id": 802777377,
       "node_id": "RA_kwDORj5l3c4v2Wkh",
       "name": "h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz",
@@ -70,10 +70,10 @@
       "download_count": 9,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777393",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777393",
       "id": 802777393,
       "node_id": "RA_kwDORj5l3c4v2Wkx",
       "name": "h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz.sha256",
@@ -106,10 +106,10 @@
       "download_count": 9,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777379",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777379",
       "id": 802777379,
       "node_id": "RA_kwDORj5l3c4v2Wkj",
       "name": "h5i-recon-v0.5.7-aarch64-unknown-linux-musl.tar.gz",
@@ -142,10 +142,10 @@
       "download_count": 9,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777396",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777396",
       "id": 802777396,
       "node_id": "RA_kwDORj5l3c4v2Wk0",
       "name": "h5i-recon-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256",
@@ -178,10 +178,10 @@
       "download_count": 7,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777390",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777390",
       "id": 802777390,
       "node_id": "RA_kwDORj5l3c4v2Wku",
       "name": "h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip",
@@ -214,10 +214,10 @@
       "download_count": 7,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777391",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777391",
       "id": 802777391,
       "node_id": "RA_kwDORj5l3c4v2Wkv",
       "name": "h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip.sha256",
@@ -250,10 +250,10 @@
       "download_count": 6,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777385",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777385",
       "id": 802777385,
       "node_id": "RA_kwDORj5l3c4v2Wkp",
       "name": "h5i-recon-v0.5.7-x86_64-unknown-linux-musl.tar.gz",
@@ -283,13 +283,13 @@
       "state": "uploaded",
       "size": 2113144,
       "digest": "sha256:07102e214c5eaa2e16a2f333b39e25ee2507245f5f60399825921ef98cd46b75",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777400",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777400",
       "id": 802777400,
       "node_id": "RA_kwDORj5l3c4v2Wk4",
       "name": "h5i-recon-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256",
@@ -322,10 +322,10 @@
       "download_count": 14,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777381",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777381",
       "id": 802777381,
       "node_id": "RA_kwDORj5l3c4v2Wkl",
       "name": "h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz",
@@ -358,10 +358,10 @@
       "download_count": 9,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777395",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777395",
       "id": 802777395,
       "node_id": "RA_kwDORj5l3c4v2Wkz",
       "name": "h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz.sha256",
@@ -394,10 +394,10 @@
       "download_count": 9,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777387",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777387",
       "id": 802777387,
       "node_id": "RA_kwDORj5l3c4v2Wkr",
       "name": "h5i-test-v0.5.7-aarch64-unknown-linux-musl.tar.gz",
@@ -430,10 +430,10 @@
       "download_count": 8,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777384",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777384",
       "id": 802777384,
       "node_id": "RA_kwDORj5l3c4v2Wko",
       "name": "h5i-test-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256",
@@ -466,10 +466,10 @@
       "download_count": 8,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777402",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777402",
       "id": 802777402,
       "node_id": "RA_kwDORj5l3c4v2Wk6",
       "name": "h5i-test-v0.5.7-x86_64-pc-windows-msvc.zip",
@@ -502,10 +502,10 @@
       "download_count": 8,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-pc-windows-msvc.zip"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-pc-windows-msvc.zip"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777383",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777383",
       "id": 802777383,
       "node_id": "RA_kwDORj5l3c4v2Wkn",
       "name": "h5i-test-v0.5.7-x86_64-pc-windows-msvc.zip.sha256",
@@ -538,10 +538,10 @@
       "download_count": 7,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777378",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777378",
       "id": 802777378,
       "node_id": "RA_kwDORj5l3c4v2Wki",
       "name": "h5i-test-v0.5.7-x86_64-unknown-linux-musl.tar.gz",
@@ -574,10 +574,10 @@
       "download_count": 15,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777403",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777403",
       "id": 802777403,
       "node_id": "RA_kwDORj5l3c4v2Wk7",
       "name": "h5i-test-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256",
@@ -610,10 +610,10 @@
       "download_count": 13,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777372",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777372",
       "id": 802777372,
       "node_id": "RA_kwDORj5l3c4v2Wkc",
       "name": "h5i-v0.5.7-aarch64-apple-darwin.tar.gz",
@@ -643,13 +643,13 @@
       "state": "uploaded",
       "size": 12242913,
       "digest": "sha256:df4389bbb9236b761ce2605c3c6cb3b15f177cda814e8bc7603a008150134a61",
-      "download_count": 19,
+      "download_count": 20,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777394",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777394",
       "id": 802777394,
       "node_id": "RA_kwDORj5l3c4v2Wky",
       "name": "h5i-v0.5.7-aarch64-apple-darwin.tar.gz.sha256",
@@ -682,10 +682,10 @@
       "download_count": 13,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777373",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777373",
       "id": 802777373,
       "node_id": "RA_kwDORj5l3c4v2Wkd",
       "name": "h5i-v0.5.7-aarch64-unknown-linux-musl.tar.gz",
@@ -715,13 +715,13 @@
       "state": "uploaded",
       "size": 13570463,
       "digest": "sha256:b1c687f79251f546a655b6cd2f75a0ac8c912a8e87ce0a9f573cfc895997578a",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777386",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777386",
       "id": 802777386,
       "node_id": "RA_kwDORj5l3c4v2Wkq",
       "name": "h5i-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256",
@@ -751,13 +751,13 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:6808ca0fe9dedff0557dbee92b9e04bb623bf80ccc4e854bb23c388193075102",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777392",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777392",
       "id": 802777392,
       "node_id": "RA_kwDORj5l3c4v2Wkw",
       "name": "h5i-v0.5.7-x86_64-pc-windows-msvc.zip",
@@ -790,10 +790,10 @@
       "download_count": 16,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-pc-windows-msvc.zip"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-pc-windows-msvc.zip"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777388",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777388",
       "id": 802777388,
       "node_id": "RA_kwDORj5l3c4v2Wks",
       "name": "h5i-v0.5.7-x86_64-pc-windows-msvc.zip.sha256",
@@ -826,10 +826,10 @@
       "download_count": 7,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777371",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777371",
       "id": 802777371,
       "node_id": "RA_kwDORj5l3c4v2Wkb",
       "name": "h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz",
@@ -859,13 +859,13 @@
       "state": "uploaded",
       "size": 14381546,
       "digest": "sha256:cee3ede12ba4f7b4c63ab5c143e43279de26ddf2c8ad6e90b7592f3a8a5b1235",
-      "download_count": 36,
+      "download_count": 39,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:24Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777389",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777389",
       "id": 802777389,
       "node_id": "RA_kwDORj5l3c4v2Wkt",
       "name": "h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256",
@@ -895,13 +895,13 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:0b83fa414a802f5b48c9994117a62f39635b4e5703c09acf718d51db849b18b2",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777369",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777369",
       "id": 802777369,
       "node_id": "RA_kwDORj5l3c4v2WkZ",
       "name": "h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz",
@@ -934,10 +934,10 @@
       "download_count": 9,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777376",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777376",
       "id": 802777376,
       "node_id": "RA_kwDORj5l3c4v2Wkg",
       "name": "h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz.sha256",
@@ -970,10 +970,10 @@
       "download_count": 9,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-apple-darwin.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777399",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777399",
       "id": 802777399,
       "node_id": "RA_kwDORj5l3c4v2Wk3",
       "name": "h5i-websec-v0.5.7-aarch64-unknown-linux-musl.tar.gz",
@@ -1003,13 +1003,13 @@
       "state": "uploaded",
       "size": 3092552,
       "digest": "sha256:b151ec06ec0df1ce807017b9dd3a0f370ee85f7d1b347df27c73f8149a3d7f49",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777397",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777397",
       "id": 802777397,
       "node_id": "RA_kwDORj5l3c4v2Wk1",
       "name": "h5i-websec-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256",
@@ -1042,10 +1042,10 @@
       "download_count": 8,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-aarch64-unknown-linux-musl.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777380",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777380",
       "id": 802777380,
       "node_id": "RA_kwDORj5l3c4v2Wkk",
       "name": "h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip",
@@ -1075,13 +1075,13 @@
       "state": "uploaded",
       "size": 4324875,
       "digest": "sha256:1546436a740824f6301737b176d32b481e8ed4a30816060906f60d6c5c2968f1",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777382",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777382",
       "id": 802777382,
       "node_id": "RA_kwDORj5l3c4v2Wkm",
       "name": "h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip.sha256",
@@ -1114,10 +1114,10 @@
       "download_count": 7,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-pc-windows-msvc.zip.sha256"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777370",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777370",
       "id": 802777370,
       "node_id": "RA_kwDORj5l3c4v2Wka",
       "name": "h5i-websec-v0.5.7-x86_64-unknown-linux-musl.tar.gz",
@@ -1150,10 +1150,10 @@
       "download_count": 20,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-unknown-linux-musl.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/h5i-dev/h5i/releases/assets/802777401",
+      "url": "https://api.github.com/repos/nocompiler-dev/h5i/releases/assets/802777401",
       "id": 802777401,
       "node_id": "RA_kwDORj5l3c4v2Wk5",
       "name": "h5i-websec-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256",
@@ -1186,11 +1186,11 @@
       "download_count": 15,
       "created_at": "2026-11-28T01:40:23Z",
       "updated_at": "2026-11-28T01:40:23Z",
-      "browser_download_url": "https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
+      "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-x86_64-unknown-linux-musl.tar.gz.sha256"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/h5i-dev/h5i/tarball/v0.5.7",
-  "zipball_url": "https://api.github.com/repos/h5i-dev/h5i/zipball/v0.5.7",
+  "tarball_url": "https://api.github.com/repos/nocompiler-dev/h5i/tarball/v0.5.7",
+  "zipball_url": "https://api.github.com/repos/nocompiler-dev/h5i/zipball/v0.5.7",
   "body": "## Install\n\nOne binary. `h5i` unifies web development, formal verification\nwith Lean 4, and red-teaming around a composable Rust framework.\n\n**Linux / macOS:**\n```bash\ncurl -L https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-v0.5.7-<TARGET>.tar.gz | tar -xz\nsudo mv h5i /usr/local/bin/\n```\n\n**Windows:** download the `.zip`, extract `h5i.exe`, and add it to your `PATH`.\n\n### The browser\n\n```bash\nh5i browser open https://example.com\nh5i browser snapshot\nh5i browser requests     # what it asked for, and what was refused\nh5i browser audit        # the whole session, afterwards\n```\n\nA session is Chromium, driven through\n[agent-browser](https://github.com/vercel-labs/agent-browser)\n(`npm install -g agent-browser`), and captured at a proxy this\nbinary runs: every request is policy-checked and written down\nbefore it moves.\n\n### The websec workbench\n\n`h5i-websec` is a separate archive, and installing it is a\ndeliberate act:\n\n```bash\ncurl -L https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-websec-v0.5.7-<TARGET>.tar.gz | tar -xz\nh5i plugin install websec --from ./h5i-websec\n```\n\nIt holds no privilege of its own: every verb runs the `h5i browser`\nverbs a person would type, through the same policy, budget and\nreceipts.\n\n### The recon ledger\n\n`h5i-recon` is the other plugin, and it arrives the same way:\n\n```bash\ncurl -L https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-recon-v0.5.7-<TARGET>.tar.gz | tar -xz\nh5i plugin install recon --from ./h5i-recon\n```\n\nIt records what a target exposes, where each candidate came from,\nand which stored message confirmed it. Discovery only: a URL read\nout of a bundle stays a candidate until a request answers for it,\nand nothing here is called a vulnerability.\n\n### Security regression tests\n\n`h5i-test` replays repository-owned attack flows and hands their\nevidence to repository-owned external oracles:\n\n```bash\ncurl -L https://github.com/h5i-dev/h5i/releases/download/v0.5.7/h5i-test-v0.5.7-<TARGET>.tar.gz | tar -xz\nh5i plugin install test --from ./h5i-test\nh5i test .h5i-tests/tests --target http://localhost:3000\n```\n\nIt writes JSON and JUnit. OpenAPI coverage is report-only unless\n`--min-coverage` is explicitly supplied.\n\nEvery request it makes is checked against an allowlist — every\nrequest and every redirect hop — and written to the log before any\nbytes move. A request that is not in `h5i browser requests` did not\nhappen. What a box adds, with `--in`, is that the record gains a\nwitness outside the browser; on a bare host that part is not\nclaimed.\n\n### Available targets\n\n| Target | Platform |\n|--------|---------|\n| `x86_64-unknown-linux-musl` | Linux x86_64 (static, glibc-free) |\n| `aarch64-unknown-linux-musl` | Linux arm64 (static, glibc-free) |\n| `aarch64-apple-darwin` | macOS Apple Silicon (arm64) |\n| `x86_64-pc-windows-msvc` | Windows x86_64 |\n\nIntel Macs have no published build: Rosetta 2 translates x86_64 to\narm64, not the reverse, so the `aarch64-apple-darwin` archive will\nnot run there. Build from source instead:\n`cargo install --git https://github.com/h5i-dev/h5i`\n\nEach archive is accompanied by a `.sha256` checksum file.\n\n\n## What's Changed\n* rename from o5s to o1s by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/815\n* improve video by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/816\n* Embed the demo film from YouTube; keep the MP4 outside docs/ by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/817\n* add o5s and h5i-app-h1 study to showcase by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/818\n* Improve slide by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/819\n* add senv to showcase by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/820\n* h5i app: say when a project's Lean library predates this h5i, and fix… by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/821\n* update the video by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/822\n* update the youtube video by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/823\n* update pitch, landing stats and demo page by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/824\n* update landing stars by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/825\n* h5i-app: add optional Veil temporal verification backend and real Rus… by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/826\n* Update README.md by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/827\n* Clarify automatic specification generation with spec-kit by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/828\n* Improve skill by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/829\n* Update README.md by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/830\n* Update index.html by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/831\n* bump to 0.5.7 by @Koukyosyumei in https://github.com/h5i-dev/h5i/pull/832\n\n\n**Full Changelog**: https://github.com/h5i-dev/h5i/compare/v0.5.6...v0.5.7",
   "mentions_count": 1
 }
