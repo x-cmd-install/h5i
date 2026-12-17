@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4815290,
       "digest": "sha256:d68d0f15ec0a7f8f97defbaa854ee4f63c72fc67d31aab752c536add86511634",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-11T18:12:29Z",
       "updated_at": "2026-12-11T18:12:30Z",
       "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.8/h5i-v0.5.8-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:0536a23b1837f0c2cbd470efa2500d6c8e8ef0ced432535970f40a3b13ff5a27",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-11T18:12:29Z",
       "updated_at": "2026-12-11T18:12:29Z",
       "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.8/h5i-v0.5.8-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5193821,
       "digest": "sha256:db40f87714e970a686e0de614947a5d25db361d1e96ca33b103b5adda1a9dc37",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-12-11T18:12:29Z",
       "updated_at": "2026-12-11T18:12:30Z",
       "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.8/h5i-v0.5.8-x86_64-unknown-linux-musl.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:e1ee1af064bd38091b1b5498ca583cebc80e120402b6f796e35a0c9766a0cf8b",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-11T18:12:29Z",
       "updated_at": "2026-12-11T18:12:29Z",
       "browser_download_url": "https://github.com/nocompiler-dev/h5i/releases/download/v0.5.8/h5i-v0.5.8-x86_64-unknown-linux-musl.tar.gz.sha256"
